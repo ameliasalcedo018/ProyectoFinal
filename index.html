@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina de inicio</title>
+    <link rel="stylesheet" href="./estilos.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <nav class="rounded-lg border shadow-lg overflow-hidden p-2 bg-white border-slate-200 shadow-slate-950/5 mx-auto w-full max-w-screen-xl mt-4">
+        <div class="flex items-center flex-wrap">
+            <a class="font-sans antialiased text-sm text-current mx-2 block py-1 font-semibold">Ferreteria Del Valle</a>
+            <div class="ml-auto mr-2">
+                <ul class="list-none m-2 flex flex-row flex-wrap gap-x-3 gap-y-1 items-center">
+                    <li class="text-center">
+                        <a href="index.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700">Pagina de inicio</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="sobrenosotros.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700">Sobre Nosotros</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="productos.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700"> Nuestros Productos</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="servicios.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700"> Nuestros Servicios</a>
+                    </li>
+                    <!-- Icono y contador del carrito -->
+                    <li class="text-center">
+                        <a href="#" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700 flex items-center gap-1">
+                            Carrito <span id="contador-carrito" class="bg-amber-600 text-white px-2 rounded-full text-xs">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <br>
+
+    <div>
+        <h1> Ferreteria Del Valle </h1>
+    </div>
+
+    <br>
+
+    <main class="grid-imgp">
+        <div class="imagnen-principal">
+            <img src="./imagenes/ferreteriaproyecto.jpg" alt="Nuestros personal">
+        </div>
+    </main>
+
+    <br>
+
+    <main class="grid-ordenar">
+        <div class="ordenar"> 
+            <button><a href="productos.html" class="enlace-boton"> Mira los productos que tenemos disponibles! </a></button>
+        </div>
+    </main>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Servicios</title>
+    <link rel="stylesheet" href="./estilos.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    
+    <nav class="rounded-lg border shadow-lg overflow-hidden p-2 bg-white border-slate-200 shadow-slate-950/5 mx-auto w-full max-w-screen-xl mt-4">
+        <div class="flex items-center flex-wrap">
+            <a class="font-sans antialiased text-sm text-current mx-2 block py-1 font-semibold">Ferreteria Del Valle</a>
+            <div class="ml-auto mr-2">
+                <ul class="list-none m-2 flex flex-row flex-wrap gap-x-3 gap-y-1 items-center">
+                    <li class="text-center">
+                        <a href="index.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700">Pagina de inicio</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="sobrenosotros.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700">Sobre Nosotros</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="productos.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700"> Nuestros Productos</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="servicios.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700"> Nuestros Servicios</a>
+                    </li>
+                    <!-- Icono y contador del carrito -->
+                    <li class="text-center">
+                        <a href="#" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700 flex items-center gap-1">
+                            Carrito <span id="contador-carrito" class="bg-amber-600 text-white px-2 rounded-full text-xs">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <br>
+
+    <h1> Nuestros Servicios </h1>
+
+    <section class="grid-productos">
+        <div class="productos">
+            <h2>Corte de Materiales</h2>
+            <p>Corte preciso de madera, metal, tuberías y láminas según las medidas que necesites.</p>
+            <img src="./Imagenes/corte.jpg" alt="Corte de materiales">
+        </div>
+
+        <div class="productos">
+            <h2>Duplicado de Llaves</h2>
+            <p>Duplicado de llaves para casas, vehículos, candados y cerraduras de seguridad.</p>
+            <img src="./Imagenes/llaves.jpg" alt="Duplicado de llaves">
+        </div>
+
+        <div class="productos">
+            <h2>Asesoría Técnica</h2>
+            <p>Recomendaciones de herramientas y materiales adecuados para tu proyecto o reparación.</p>
+            <img src="./Imagenes/asesoria.jpg" alt="Asesoría técnica">
+        </div>
+
+        <div class="productos">
+            <h2>Envío a Domicilio</h2>
+            <p>Llevamos tu compra hasta la puerta de tu casa o obra en toda la ciudad.</p>
+            <img src="./Imagenes/envio.jpg" alt="Envío a domicilio">
+        </div>
+
+        <div class="productos">
+            <h2>Reparación de Herramientas</h2>
+            <p>Mantenimiento y reparación de taladros, sierras, martillos y equipos eléctricos.</p>
+            <img src="./Imagenes/reparacion.jpg" alt="Reparación de herramientas">
+        </div>
+
+        <div class="productos">
+            <h2>Arriendo de Equipos</h2>
+            <p>Alquiler de herramientas especializadas, andamios, taladros y equipos de construcción.</p>
+            <img src="./Imagenes/arriendo.jpg" alt="Arriendo de equipos">
+        </div>
+    </section>
+
+    <!-- Panel del carrito -->
+    <div id="panel-carrito" class="panel-carrito">
+        <div class="cabecera-carrito">
+            <h3>Tu Carrito</h3>
+            <button id="cerrar-carrito" class="boton-cerrar">✕</button>
+        </div>
+        <div id="lista-carrito" class="lista-carrito"></div>
+        <div class="total-carrito">
+            <strong>Total: $<span id="total">0.00</span></strong>
+        </div>
+        <button id="boton-vaciar" class="boton-vaciar">Vaciar Carrito</button>
+    </div>
+
+    <br>
+
+<section class="formulario-contacto">
+    <h1>Contáctanos</h1>
+    <p class="texto-form">Cuéntanos qué necesitas y te responderemos pronto</p>
+    <form onsubmit="enviarFormulario(event)">
+        <div class="grupo-form">
+            <label for="nombre">Tu Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Escribe tu nombre">
+        </div>
+        <div class="grupo-form">
+            <label for="correo">Correo Electrónico:</label>
+            <input type="email" id="correo" name="correo" required placeholder="correo@ejemplo.com">
+        </div>
+        <div class="grupo-form">
+            <label for="mensaje">¿Qué servicio necesitas?:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Describe lo que necesitas..."></textarea>
+        </div>
+        <button type="submit" class="boton-enviar">Enviar Solicitud</button>
+    </form>
+</section>
+
+    <script src="./script.js"></script>
+</body>
+</html>

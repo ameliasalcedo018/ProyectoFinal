@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+    <link rel="stylesheet" href="./estilos.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+        <nav class="rounded-lg border shadow-lg overflow-hidden p-2 bg-white border-slate-200 shadow-slate-950/5 mx-auto w-full max-w-screen-xl mt-4">
+        <div class="flex items-center flex-wrap">
+            <a class="font-sans antialiased text-sm text-current mx-2 block py-1 font-semibold">Ferreteria Del Valle</a>
+            <div class="ml-auto mr-2">
+                <ul class="list-none m-2 flex flex-row flex-wrap gap-x-3 gap-y-1 items-center">
+                    <li class="text-center">
+                        <a href="index.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700">Pagina de inicio</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="sobrenosotros.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700">Sobre Nosotros</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="productos.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700"> Nuestros Productos</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="servicios.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700"> Nuestros Servicios</a>
+                    </li>
+                    <!-- Icono y contador del carrito -->
+                    <li class="text-center">
+                        <a href="#" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700 flex items-center gap-1">
+                            Carrito <span id="contador-carrito" class="bg-amber-600 text-white px-2 rounded-full text-xs">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<br>
+
+    <section>
+        <div>
+            <h1>  Nuestros Productos </h1>
+            <br>
+        </div>
+    </section>
+
+    <section class="grid-productos">
+        <div class=" productos">
+            <h2>Taladro</h2>
+            <h2>85$</h2>
+            <h2> Descripción: Taladro inalámbrico de 1/2 y 20V - PRETUL</h2>
+            <img src="./imagenes/taladroazul.jpg" alt="Taladro azul">
+            <button class="agregar-carrito bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded mt-2" data-nombre="Taladro" data-precio="85">Agregar al carrito</button>
+        </div>
+
+        <div class=" productos">
+            <h2>Botiquín</h2>
+            <h2>11,50$</h2>
+            <h2> Descripción: Botiquín de primeros auxilios con estuche azul, con todo tipo de insumo médico - WEIR</h2>
+            <img src="./imagenes/boti.jpg" alt="Botiquín completo">
+            <button class="agregar-carrito bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded mt-2" data-nombre="Botiquín" data-precio="11.50">Agregar al carrito</button>
+        </div>
+
+        <div class=" productos">
+            <h2>Alicate</h2>
+            <h2>7$</h2>
+            <h2> Descripción: Alicate Hacendado 10 Stanley - STANLEY</h2>
+            <img src="./imagenes/alicaterojo.jpg" alt=" Alicate multiuso">
+            <button class="agregar-carrito bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded mt-2" data-nombre="Alicate" data-precio="7">Agregar al carrito</button>
+        </div>
+
+        <div class=" productos">
+            <h2>Mangera</h2>
+            <h2>35$</h2>
+            <h2> Descripción: Manguera para oxiacetileno, de 1/4" - TRUPER</h2>
+            <img src="./imagenes/Mangeraverde.jpg" alt="Mangera Roja">
+            <button class="agregar-carrito bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded mt-2" data-nombre="Mangera" data-precio="35">Agregar al carrito</button>
+        </div>
+
+        <div class=" productos">
+            <h2> Termometro Blanco</h2>
+            <h2>4,50$</h2>
+            <h2> Descripción: Termómetro grande con cuerpo plástico y escalas de medición en °C y °F - GARDEN DEPOT</h2>
+            <img src="./imagenes/termometro2.jpg" alt="Termometro profesional">
+        <button class="agregar-carrito bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded mt-2" data-nombre="Termometro Blanco" data-precio="4.50">Agregar al carrito</button>
+        </div>
+
+        <div class=" productos">
+            <h2> Martillo</h2>
+            <h2>4,90$</h2>
+            <h2> Descripción: Martillo Stanley Mango Madera 20Onz Basi - STANLEY</h2>
+            <img src="./imagenes/martillomadera.jpg " alt="Martillo Stanley">
+            <button class="agregar-carrito bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded mt-2" data-nombre="Martillo" data-precio="4.90">Agregar al carrito</button>
+        </div>
+    
+    <div class="Vaciar-Carrito">
+        <button class="boton-vaciar">Vaciar Carrito</button>
+    </div>
+
+    </section>
+
+    <div id="panel-carrito" class="panel-carrito">
+    <div class="cabecera-carrito">
+        <h3>Tu Carrito</h3>
+        <button id="cerrar-carrito" class="boton-cerrar">✕</button>
+    </div>
+    <div id="lista-carrito" class="lista-carrito"></div>
+    <div class="total-carrito">
+        <strong>Total: $<span id="total">0.00</span></strong>
+    </div>
+</div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

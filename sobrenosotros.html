@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+        corePlugins: {
+        preflight: false
+        }
+    }
+    </script>
+    <link rel="stylesheet" href="./estilos.css">
+</head>
+<body>
+
+        <nav class="rounded-lg border shadow-lg overflow-hidden p-2 bg-white border-slate-200 shadow-slate-950/5 mx-auto w-full max-w-screen-xl mt-4">
+        <div class="flex items-center flex-wrap">
+            <a class="font-sans antialiased text-sm text-current mx-2 block py-1 font-semibold">Ferreteria Del Valle</a>
+            <div class="ml-auto mr-2">
+                <ul class="list-none m-2 flex flex-row flex-wrap gap-x-3 gap-y-1 items-center">
+                    <li class="text-center">
+                        <a href="index.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700">Página de inicio</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="sobrenosotros.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700">Sobre Nosotros</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="productos.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700"> Nuestros Productos</a>
+                    </li>
+                    <li class="text-center">
+                        <a href="servicios.html" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700"> Nuestros Servicios</a>
+                    </li>
+                    <!-- Icono y contador del carrito -->
+                    <li class="text-center">
+                        <a href="#" class="font-sans antialiased text-sm text-current p-1 hover:text-amber-700 flex items-center gap-1">
+                            Carrito <span id="contador-carrito" class="bg-amber-600 text-white px-2 rounded-full text-xs">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <br>
+
+        <h1> Sobre Nosotros </h1>
+        
+    <br>
+
+    <section class="grid-imgnosotros">
+        <div class="imgnosotros">
+        <img src="./imagenes/imagen_sobrenosotros.jpg" alt="atencion al cliente">
+        </div>
+    </section>
+    
+    <section class="grid-txtnosotros">
+        <div class="txtnosotros">
+            <p>
+                Somos una ferretería comprometida con ofrecer productos de calidad y soluciones confiables para proyectos de construcción, reparación, mantenimiento y mejoras del hogar. Contamos con una amplia variedad de herramientas, materiales y artículos de ferretería, brindando una atención amable y personalizada para ayudar a nuestros clientes a encontrar exactamente lo que necesitan. Nuestro objetivo es satisfacer las necesidades de cada cliente, ofreciendo productos a precios accesibles y un servicio eficiente basado en la confianza y la responsabilidad.
+            </p>
+        </div>
+    </section>
+</body>
+</html>
